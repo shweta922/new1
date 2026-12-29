@@ -1,70 +1,111 @@
- html {
-    width: 100%;
-    height: 100%;
-  }
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
+* {
     margin: 0;
-  }
-
-  body {
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
     width: 100%;
     height: 100%;
     margin: 0;
     background-color: #8DA6F7;
+    padding:30px;
   }
-
-  .card-container {
+.main-container{
+  display:flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.left-card{
+  border-radius: 30px;
+  height:auto;
+  background-color: rgba(236, 236, 23, 0.489);
+  width:30%;
+  padding:5px;
+}
+.heading-section{
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sections{
     display: flex;
-    justify-content: space-evenly;
     align-items: center;
-    height: 100%;
-  }
-
-  .card-component {
-    background-color: #F0F8FF;
-    width: 400px;
-    padding: 1rem;
-    border-radius: 30px;
-  }
-
-  .card-header {
-    display: flex;
+    gap:3px;
+    padding:15px;
+}
+.svg{
+  display:flex;
+  width:80px;
+  height:60px;
+  gap:10px;
+  padding-right:20px;
+}
+.icon-container{
+  border-radius:100%;
+  background-color: rgba(255, 166, 0, 0.427);
+  padding:10px;
+  margin:3px;
+}
+.icon svg{
+  display:flex;
+  width:20px;
+  height:20px;
+}
+.checkbox1 svg{
+  width:20px;
+  height:20px;
+}
+.card-pill{
+  background-color: aliceblue;
+  border-radius:35px;
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  margin:2px;
+}
+.checkbox1{
+  display: flex;
+  align-items:center;
+}
+.image-container{
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 7px;
+    background-color: blanchedalmond;
+    margin:7px;
+}
+.image{
+    width:335px;
+    height:180px;
+    overflow: hidden;
+    border-radius: 20px;
+    object-fit: cover;
+    padding:3px;
+}
+.image-con{
+    width: auto;
+    height:auto;
+    overflow: hidden;
+    border-radius: 15px;
+    margin:5px;
+}
+.image1{
+   width:350px;
+    height:200px;
+    object-fit: cover;
+    display: block;
+}
+.list {
+    padding-left:25px;
+}
+.list ul {
+    padding-top:30px;
     justify-content: space-between;
-    align-items: center;
-  }
-
-  .card-header-content {
-    display: flex;
-    align-items: center;
-  }
-
-  .icon-container {
-    width: 24px;
-    height: 24px;
-  }
-
-
-  .card-pill {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: #fff;
-    border-radius: 40px;
-    padding: 3px;
-    padding-right: 12px;
-  }
-
-  .card-icon-bg-circle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #FFF5EE;
-    border-radius: 100%;
-    width: 44px;
-    height: 44px;
-  }
+}
+.tick svg{
+  width:20px;
+  height:20px; 
+  display:inline;
+  justify-content: space-between;
+}
