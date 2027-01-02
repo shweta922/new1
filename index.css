@@ -87,7 +87,6 @@ body {
 .image-con{
     width: auto;
     height:auto;
-    overflow: hidden;
     border-radius: 15px;
     margin:5px;
 }
@@ -96,6 +95,7 @@ body {
     height:245px;
     object-fit: cover;
     display: block;
+    overflow:hidden;
 }
 .list {
     padding-left:25px;
